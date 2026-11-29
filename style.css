@@ -477,6 +477,8 @@ summary::marker { color: var(--blue); }
 .article-content h2:first-child { margin-top: 0; }
 .article-content p,
 .article-content li { font-size: 1.05rem; line-height: 1.65; }
+.writing-page .article-content p,
+.writing-page .article-content li { text-align: justify; }
 .article-content p { margin-bottom: 20px; }
 .article-content ul { margin: 0 0 28px; padding-left: 24px; }
 .article-content li + li { margin-top: 9px; }
