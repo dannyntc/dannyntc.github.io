@@ -32,9 +32,10 @@ The site follows the original profile layout: a warm off-white page, a fixed lef
 - The introduction uses a compact sans-serif headline, a muted pipe-separated specialization line, and a 32px desktop separation between those roles.
 - Section headings begin with the heading itself; small blue eyebrow and article-kicker labels are not used as section markers.
 - The transition from the introduction to Work uses a tighter first-section rhythm while later sections retain their established spacing.
-- Work uses bordered full-width cards with context, contribution, and documented result.
+- Work uses a single-column reading flow with a stacked context summary, contribution, narrative, and documented result.
 - Projects uses a two-column bordered-card grid with native disclosures for implementation detail.
 - Writing is a rule-separated reading list for essays on tools, judgment, and usable processes.
+- Work and Writing detail pages use a moderately wide shared reading column, stacked summaries and outcomes, and justified body text.
 - About Me combines bordered experience and education cards, community notes, and contact links without tinted backgrounds.
 
 ## Interaction
