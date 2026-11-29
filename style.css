@@ -472,7 +472,12 @@ summary::marker { color: var(--blue); }
 .article-aside p { font-size: 0.92rem; margin-bottom: 0; }
 .article-aside strong { color: var(--ink); display: block; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.08em; margin-bottom: 3px; text-transform: uppercase; }
 .article-content { margin-inline: auto; max-width: 720px; }
-.writing-page .article-content { margin-left: 0; margin-right: auto; }
+.writing-page .article-content {
+  margin-left: 0;
+  margin-right: auto;
+  max-width: none;
+  width: 100%;
+}
 .article-content h2 { font-size: 1.45rem; margin: 40px 0 12px; }
 .article-content h2:first-child { margin-top: 0; }
 .article-content p,
