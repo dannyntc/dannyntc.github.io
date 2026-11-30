@@ -382,6 +382,8 @@ summary::marker { color: var(--blue); }
 
 .subsection-title--spaced { margin-top: 34px; }
 
+.community-note { margin-top: 36px; }
+
 .timeline,
 .education-list { display: grid; gap: 18px; }
 
